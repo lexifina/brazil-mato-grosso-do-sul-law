@@ -13,3 +13,5 @@ govato.nsf, Lotus Notes; robots 404). al.ms.gov.br (ALEMS) has no legislation ba
   page still shows the text, "OBS: Dispositivo vigente até 31 de dezembro de 2026"). LC pages: number/ementa/D.O. from
   the hidden fields Ato_DspNum, Ato_DspEmenta, Ato_DspNumDO; an LC with every article struck = wholly revoked, left out.
 - br_lib.py here: ADT regex also takes "Disposições Constitucionais Gerais e Transitórias", HEAD takes "Ato das Disposi".
+- 13:28: Constituição + 287 LCs (20-lc-01..06) verified (check.py 288 clean, check_letters 0, audit []) and PUBLISHed; 67 LCs wholly revoked and 2 altered with undated notes left out. Next: Leis Estaduais (view "Lei Estadual"), Emendas.
+- 13:45: main 93d48a3 (289 commits). Claim deleted.
