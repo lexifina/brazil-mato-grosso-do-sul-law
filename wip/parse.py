@@ -24,7 +24,7 @@ BLOCK = {'p', 'div', 'br', 'tr', 'li', 'table', 'tbody', 'thead', 'ul', 'ol', 'c
          'h4', 'h5', 'h6'}
 VOID = {'br', 'img', 'meta', 'link', 'hr', 'input', 'col', 'area', 'base', 'wbr'}
 NOTE = re.compile(r'\(\s*(?:Nova\s+reda|Reda[çc]|Acresc|Revogad|Inclu[íi]d|Alterad|Renumerad|Suprimid|Vide\b|Vig[êe]n|'
-                  r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Vetad|Efic[áa]cia|Derrogad|Transformad|Prorrogad|'
+                  r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Efic[áa]cia|Derrogad|Transformad|Prorrogad|'
                   r'Obs\b|Express[ãa]o|Express[õo]es)(?:[^()]|\([^()]*\))*\)', re.I)
 BOILER = re.compile(r'^(?:\(\*\) Os textos contidos nesta base de dados.*|Texto Constitucional promulgado em .* consolidado '
                     r'com as altera[çc][õo]es adotadas pelas Emendas Constitucionais\.?)$', re.I)
@@ -142,7 +142,10 @@ DECISIONS = [
     '"(*) Os textos contidos nesta base de dados têm caráter meramente informativo..." and the line "Texto '
     'Constitucional promulgado em 5 de outubro de 1989, consolidado com as alterações adotadas pelas Emendas '
     'Constitucionais." are left out.',
-    'One file per Art. (articles of the Ato das Disposições Constitucionais Transitórias as adt-*); headings of the '
+    'A struck-through ordinal sign on its own ("n<s>º</s>") is the page\'s typography, not an earlier wording, and is '
+    'kept. A Lei Complementar whose every article is struck through has been revoked as a whole and is left out, as is '
+    'an altered one whose notes cite no date. "(VETADO)" is part of the enacted text and is kept.',
+    'One file per Art. (articles of the Ato das Disposições Constitucionais Gerais e Transitórias as adt-*); headings of the '
     'Títulos, Capítulos and Seções stand above the first article under them; "000-titulo" holds the title, the ementa '
     'and the preamble. Text after the last article (place, date, signatures) stays with the last article.',
 ]
@@ -175,6 +178,48 @@ def constitution(today):
     return act, laws
 
 
+def hidden(s, name):
+    m = re.search(r'<input name="' + name + r'" type="hidden" value="([^"]*)"', s)
+    return norm(html.unescape(m.group(1))) if m else ''
+
+
+def lc_of(url, today):
+    b = raw(url)
+    if b is None:
+        return None, {}, 'not fetched'
+    s = b.decode('cp1252', 'replace')
+    head = hidden(s, 'Ato_DspNum')
+    m = re.search(r'(?i)LEI\s+COMPLEMENTAR\s+N[º°o.]*\s*(\d+)', head)
+    ds = dates(head)
+    if not m or not ds:
+        return None, {}, 'no number or date'
+    n, enacted = int(m.group(1)), ds[0]
+    pub = dates(hidden(s, 'Ato_DspNumDO'))
+    published = pub[0] if pub and pub[0] >= enacted else None
+    lines, notes, old = split(s)
+    units = units_of(lines, adt=False)
+    if not any(k.startswith('art-') for k in units):
+        return None, {}, 'no article left (wholly revoked: every article struck through)'
+    first = published or enacted
+    alts = [x for x in notes if is_alteration(x)]
+    alter = sorted(d for x in alts for d in dates(x) if first < d <= today)
+    if alts and not alter:
+        return None, {}, 'altered, no dated note'
+    y = enacted[:4]
+    slug = law = f'lc-{y}-{n:03d}'
+    label = f'Lei Complementar nº {n}, de {enacted[8:10]}/{enacted[5:7]}/{y}'
+    ementa = hidden(s, 'Ato_DspEmenta')
+    laws = {law: {'label': label, 'title': ementa or label, 'kind': 'law', 'enacted': enacted, 'published': published,
+                  'url': url, 'temporary_until': None, 'restores': None, 'note': None}}
+    v = {'from': alter[-1] if alter else first, 'source_url': url, 'sha256': sha(b), 'units': units}
+    if alter:
+        v['note'] = (f'Text in force as consolidated by the Governo do Estado de Mato Grosso do Sul; {label} was altered '
+                     f'on {len(set(alter))} date(s) its notes cite, the latest {alter[-1]}.')
+    act = {'slug': slug, 'short': f'LC {n}/{y}', 'title': label + (f' ({ementa})' if ementa and len(ementa) < 160 else ''),
+           'url': url, 'first_law': None if alter else law, 'earlier_laws': [law] if alter else [], 'versions': [v]}
+    return act, laws, 'ok'
+
+
 def part(name, acts, laws, today):
     c = {'country': COUNTRY,
          'sources': [{'name': 'Governo do Estado de Mato Grosso do Sul, Consultar Legislação (Governadoria): the page of '
@@ -187,9 +232,30 @@ def part(name, acts, laws, today):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today', required=True)
+    ap.add_argument('--part-size', type=int, default=50)
+    ap.add_argument('--dry', action='store_true')
     a = ap.parse_args()
     act, laws = constitution(a.today)
     print(part('10-constituicao', [act], laws, a.today), act['versions'][0]['from'], len(act['versions'][0]['units']))
+    idx = CACHE / 'lc-index.json'
+    if not idx.exists() or not (CACHE / 'fetch-done').exists():
+        return
+    acts, why = {}, {}
+    for r in json.loads(idx.read_text(encoding='utf-8')):
+        act, l, w = lc_of(r['url'], a.today)
+        why[w] = why.get(w, 0) + 1
+        if act and act['slug'] not in acts:
+            acts[act['slug']] = (act, l)
+    print(why)
+    order = sorted(acts.values(), key=lambda x: (next(iter(x[1].values()))['enacted'], x[0]['slug']))
+    for i in range(0, len(order), a.part_size):
+        if a.dry:
+            break
+        chunk = order[i:i + a.part_size]
+        laws = {}
+        for _, l in chunk:
+            laws.update(l)
+        print(part(f'20-lc-{i // a.part_size + 1:02d}', [x[0] for x in chunk], laws, a.today), len(chunk))
 
 
 if __name__ == '__main__':

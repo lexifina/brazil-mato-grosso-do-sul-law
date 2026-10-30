@@ -22,7 +22,7 @@ VOIDS = ('br', 'img', 'meta', 'link', 'hr', 'input', 'col', 'area', 'base', 'wbr
 BREAKS = ('p', 'div', 'br', 'tr', 'li', 'table', 'tbody', 'thead', 'ul', 'ol', 'center', 'blockquote', 'h1', 'h2', 'h3',
           'h4', 'h5', 'h6')
 NOTES = re.compile(r'\(\s*(?:Nova\s+reda|Reda[çc]|Acresc|Revogad|Inclu[íi]d|Alterad|Renumerad|Suprimid|Vide\b|Vig[êe]n|'
-                   r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Vetad|Efic[áa]cia|Derrogad|Transformad|Prorrogad|'
+                   r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Efic[áa]cia|Derrogad|Transformad|Prorrogad|'
                    r'Obs\b|Express[ãa]o|Express[õo]es)(?:[^()]|\([^()]*\))*\)', re.I)
 LINES = re.compile(r'(?im)^\s*(?:\(\*\) Os textos contidos nesta base de dados.*|OBS\s*[:.].*|Texto Constitucional '
                    r'promulgado em .* consolidado com as altera[çc][õo]es adotadas pelas Emendas Constitucionais\.?)\s*$')
