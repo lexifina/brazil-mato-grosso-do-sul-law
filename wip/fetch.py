@@ -60,14 +60,25 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=0)
     a = ap.parse_args()
-    rows, seen, start = [], set(), 1
+    # The view is grouped by year: Start=k opens year k (1 = the newest) and shows 30 rows from there; a year longer
+    # than one page goes on at Start=k.<n>. Walk the years until a page brings no new document.
+    rows, seen, k = [], set(), 1
     while True:
-        new = [d for d in docs_of(get(f'{VIEW}&Start={start}')) if d[0] not in seen]
-        if not new:
+        start, got = str(k), 0
+        while True:
+            page = get(f'{VIEW}&Start={start}')
+            s = page.decode('cp1252', 'replace')
+            new = [d for d in docs_of(page) if d[0] not in seen]
+            for d in new:
+                seen.add(d[0]); rows.append({'url': d[0], 'title': d[1]})
+            got += len(new)
+            heads = re.findall(r'Collapse=(\d+)#', s)  # the year rows on this page
+            if not new or len(set(heads)) > 1 or len(docs_of(page)) < 29:
+                break
+            start = f'{k}.{sum(1 for r in rows if True) and got + 1}'
+        if not got:
             break
-        for d in new:
-            seen.add(d[0]); rows.append({'url': d[0], 'title': d[1]})
-        start += 30
+        k += 1
     (CACHE / 'lc-index.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0), encoding='utf-8')
     print(len(rows), 'documents listed', flush=True)
     todo = rows[:a.limit] if a.limit else rows
