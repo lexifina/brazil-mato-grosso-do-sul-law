@@ -58,7 +58,7 @@ class Split(HTMLParser):
 
     def handle_data(self, d):
         color = next((e[2] for e in reversed(self.stack) if e[2]), '')
-        if any(e[1] for e in self.stack):
+        if any(e[1] for e in self.stack) and d.strip() not in ('º', '°', 'ª'):  # "n<s>º</s>": typography, kept
             self.old.append(d)
         elif color in ('#ff0000', 'red'):
             self.remarks.append(d)  # the publisher's remarks ("Obs: O Plenário do Supremo Tribunal Federal ...")

@@ -75,7 +75,7 @@ def main():
             heads = re.findall(r'Collapse=(\d+)#', s)  # the year rows on this page
             if not new or len(set(heads)) > 1 or len(docs_of(page)) < 29:
                 break
-            start = f'{k}.{sum(1 for r in rows if True) and got + 1}'
+            start = f'{k}.{got + 1}'
         if not got:
             break
         k += 1

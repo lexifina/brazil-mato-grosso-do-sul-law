@@ -38,7 +38,8 @@ def page_text(b):
         close, tag, a, text = t.group(1), (t.group(2) or '').lower(), t.group(3) or '', t.group(4)
         if text is not None:
             color = ([o[2] for o in open_ if o[2]] or [''])[-1]
-            if not any(o[1] for o in open_) and color not in ('#ff0000', 'red'):
+            struck = any(o[1] for o in open_) and html.unescape(text).strip() not in ('º', '°', 'ª')  # "n<s>º</s>"
+            if not struck and color not in ('#ff0000', 'red'):
                 out.append(re.sub(r'\s+', ' ', html.unescape(text)))
             continue
         if tag in BREAKS:
