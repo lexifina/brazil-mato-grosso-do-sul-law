@@ -10,8 +10,9 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 | Folder | Act | Versions |
 | --- | --- | ---: |
 | `constituicao/` | Constituição do Estado de Mato Grosso do Sul (5 October 1989), text in force, with the Ato das Disposições Constitucionais Gerais e Transitórias (`adt-*`) | 1 |
+| `lc-<year>-<number>/` | the Leis Complementares in the state's legislation base, except those revoked as a whole (every article struck through) | 1 each |
 
-**Partial:** only the Constituição so far; the Leis Complementares are to follow, so the history may still gain earlier commits. The Constituição is given **only as its text in force**, credited to the publisher as the oldest version available: the wordings in between are not reconstructed yet, so no earlier version is shown rather than a wrong one.
+An act the base shows no alteration for is given **as enacted**, credited to the act itself. An altered act is given **only as its text in force**, credited to the publisher as the oldest version available: the wordings in between are not reconstructed yet, so no earlier version is shown rather than a wrong one. Ordinary Leis, decrees and the Emendas Constitucionais as acts are not included yet.
 
 ## Source
 
@@ -20,7 +21,7 @@ that page's sha256, in `data/versions.json`.
 
 ## Dates
 
-The text in force is dated by the latest date among the alterations the publisher's notes cite ("(redação dada pela EC nº ..., publicada no Diário Oficial ...)", "(acrescentado pela ...)", "(revogado pela ...)", "(declarado inconstitucional ...)"), up to the day it was retrieved: a change announced for later ("revogado a partir de 1º de janeiro de 2027", beside "OBS: Dispositivo vigente até 31 de dezembro de 2026") is not yet in the text and does not date it. "Vide" and "Obs" notes do not date a version. Commits are at noon in Campo Grande.
+An unaltered Lei Complementar is dated by its publication in the Diário Oficial as the page states it ("Publicada no Diário Oficial nº ..., de ..."). The text in force is dated by the latest date among the alterations the publisher's notes cite ("(redação dada pela EC nº ..., publicada no Diário Oficial ...)", "(acrescentado pela ...)", "(revogado pela ...)", "(declarado inconstitucional ...)"), up to the day it was retrieved: a change announced for later ("revogado a partir de 1º de janeiro de 2027", beside "OBS: Dispositivo vigente até 31 de dezembro de 2026") is not yet in the text and does not date it. "Vide" and "Obs" notes do not date a version. Commits are at noon in Campo Grande.
 
 ## How it is built
 
