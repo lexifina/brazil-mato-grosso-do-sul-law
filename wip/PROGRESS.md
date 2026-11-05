@@ -15,3 +15,7 @@ govato.nsf, Lotus Notes; robots 404). al.ms.gov.br (ALEMS) has no legislation ba
 - br_lib.py here: ADT regex also takes "Disposições Constitucionais Gerais e Transitórias", HEAD takes "Ato das Disposi".
 - 13:28: Constituição + 287 LCs (20-lc-01..06) verified (check.py 288 clean, check_letters 0, audit []) and PUBLISHed; 67 LCs wholly revoked and 2 altered with undated notes left out. Next: Leis Estaduais (view "Lei Estadual"), Emendas.
 - 13:45: main 93d48a3 (289 commits). Claim deleted.
+
+- 2026-11-05, queue job 133: added `90-q133-ordinary-2026.json` with 44 ordinary-law current texts and `.PUBLISH.pending` only; independent review still required. No existing parts or publication markers changed; no push.
+- Official first expanded listing: 994 distinct ordinary laws; 50 candidate pages obtained, six held (placeholder preservation, commencement review, linked PDF annex). No exhaustive statewide coverage claim or reconstructed history. Full scratch append check: 332 acts / 341 versions, zero error counters; 44/44 new built texts independently match official HTML; literal --compare identical; privacy audits empty.
+- Evidence and next steps: `scripts/gpt-workers/jobs/q-133/report.md`, `result.json`, and `evidence/`. Static README/jurisdiction changes remain staged for coordinated review. Scratch repositories removed; continue the six holds, remaining listings and dated history.
