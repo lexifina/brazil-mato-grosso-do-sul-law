@@ -9,5 +9,13 @@
   "missing_in_force": 0,
   "trailer_errors": 0,
   "versions": 288
+ },
+ "rebuild": {
+  "commits": 297,
+  "corpus_sha256": "e8009025fcb31b8550a29eb84044233bbdc06bc968ea6bf144bd7c07ab36268c",
+  "history_tip": "5a2d4ae651cb1affd7099774324f06a07aa67a23",
+  "identical": true,
+  "main_identical": true,
+  "tags": 552
  }
 }
