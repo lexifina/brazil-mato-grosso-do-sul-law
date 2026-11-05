@@ -1,0 +1,218 @@
+{
+ "corrects": "20-lc-04.json",
+ "acts": [
+  {
+   "slug": "lc-2018-245",
+   "short": "LC 245/2018",
+   "title": "Lei Complementar nº 245, de 08/03/2018",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/2c56027b233fa64b0425824b0044147b?OpenDocument",
+   "first_law": "lc-2018-245",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-03-09",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/2c56027b233fa64b0425824b0044147b?OpenDocument",
+     "sha256": "fab0afe292e2590153e703ec7806cf434d9bc7b28da65fdb52662594e44bea75",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 245, DE 8 DE MARÇO DE 2018.\nCria, na estrutura da Polícia Militar do Estado de Mato Grosso do Sul, o estabelecimento penal militar denominado Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), localizado no Município de Campo Grande-MS.\nPublicado no Diário Oficial nº 9.611, de 9 de março de 2018, página 1.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Cria-se, na estrutura da Polícia Militar do Estado de Mato Grosso do Sul, o estabelecimento penal militar denominado Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), localizado no Município de Campo Grande-MS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), destina-se ao internamento de militares estaduais da ativa, da reserva e reformados, do sexo masculino e feminino, dos oficiais e das praças da Polícia Militar e do Corpo de Bombeiros Militar do Estado de Mato Grosso do Sul.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano) tem por finalidade custodiar presos militares estaduais provisórios, enquanto perdurar sua situação de militar, e promover a execução das penas aplicadas aos condenados, nos vários regimes, na forma da legislação federal e da específica.\nParágrafo único. O militar perde o direito de cumprir pena provisória no Presídio Militar Estadual quando houver decisão judicial que determine a sua transferência para presídio comum, em decorrência de faltas graves ou nos casos de indisciplina do interno.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A execução penal tem como objetivo efetivar as disposições de sentença ou de decisão criminal, e proporcionar condições para a reintegração social harmônica do reeducando, por meio de ações de ressocialização.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para funcionamento e efetivação de suas atividades, o Presídio Militar Estadual utilizará as estruturas físicas e os serviços operacionais da Unidade Policial Militar de Guarda e Escolta.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Comandante-Geral da Polícia Militar deverá elaborar o Regimento Interno do Presídio Militar Estadual, a ser publicada em Diário Oficial do Estado, com a devida comunicação à Auditoria Militar Estadual e ao Ministério Público Estadual.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O efetivo do Presídio Militar Estadual deverá constar em Quadro de Distribuição de Efetivo (QDE) da Corporação, aprovado por meio de tabela de lotação de pessoal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Revoga-se a Lei nº 2.607, de 27 de janeiro de 2003.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampo Grande, 8 de março de 2018.\nREINALDO AZAMBUJA SILVA\nGovernador do Estado\nANTONIO CARLOS VIDEIRA\nSecretário de Estado de Justiça e Segurança Pública\n"
+      }
+     },
+     "credits": {
+      "000-titulo": [
+       "lc-2018-245"
+      ],
+      "art-0001": [
+       "lc-2018-245"
+      ],
+      "art-0002": [
+       "lc-2018-245"
+      ],
+      "art-0003": [
+       "lc-2018-245"
+      ],
+      "art-0004": [
+       "lc-2018-245"
+      ],
+      "art-0005": [
+       "lc-2018-245"
+      ],
+      "art-0006": [
+       "lc-2018-245"
+      ],
+      "art-0007": [
+       "lc-2018-245"
+      ],
+      "art-0008": [
+       "lc-2018-245"
+      ],
+      "art-0009": [
+       "lc-2018-245"
+      ]
+     },
+     "in_force_basis": "Lei Complementar nº 245, de 08/03/2018: own commencement clause takes effect on official publication 2018-03-09.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained.",
+      "in_force_basis": "Lei Complementar nº 245, de 08/03/2018: own commencement clause takes effect on official publication 2018-03-09."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2022-11-08",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/2c56027b233fa64b0425824b0044147b?OpenDocument",
+     "sha256": "fab0afe292e2590153e703ec7806cf434d9bc7b28da65fdb52662594e44bea75",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 245, DE 8 DE MARÇO DE 2018.\nCria, na estrutura da Polícia Militar do Estado de Mato Grosso do Sul, o estabelecimento penal militar denominado Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), localizado no Município de Campo Grande-MS.\nPublicado no Diário Oficial nº 9.611, de 9 de março de 2018, página 1.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Cria-se, na estrutura da Polícia Militar do Estado de Mato Grosso do Sul, o estabelecimento penal militar denominado Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), localizado no Município de Campo Grande-MS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), destina-se ao internamento de militares estaduais da ativa, da reserva e reformados, do sexo masculino e feminino, dos oficiais e das praças da Polícia Militar e do Corpo de Bombeiros Militar do Estado de Mato Grosso do Sul.\nParágrafo único. O Presídio Militar Estadual (PME) abrigará salas com instalações e comodidades condignas, destinadas ao cumprimento do disposto no inciso V do art. 7º da Lei Federal nº 8.906, de 4 de julho de 1994.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano) tem por finalidade custodiar presos militares estaduais provisórios, enquanto perdurar sua situação de militar, e promover a execução das penas aplicadas aos condenados, nos vários regimes, na forma da legislação federal e da específica.\nParágrafo único. O militar perde o direito de cumprir pena provisória no Presídio Militar Estadual quando houver decisão judicial que determine a sua transferência para presídio comum, em decorrência de faltas graves ou nos casos de indisciplina do interno.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A execução penal tem como objetivo efetivar as disposições de sentença ou de decisão criminal, e proporcionar condições para a reintegração social harmônica do reeducando, por meio de ações de ressocialização.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para funcionamento e efetivação de suas atividades, o Presídio Militar Estadual utilizará as estruturas físicas e os serviços operacionais da Unidade Policial Militar de Guarda e Escolta.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Comandante-Geral da Polícia Militar deverá elaborar o Regimento Interno do Presídio Militar Estadual, a ser publicada em Diário Oficial do Estado, com a devida comunicação à Auditoria Militar Estadual e ao Ministério Público Estadual.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O efetivo do Presídio Militar Estadual deverá constar em Quadro de Distribuição de Efetivo (QDE) da Corporação, aprovado por meio de tabela de lotação de pessoal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Revoga-se a Lei nº 2.607, de 27 de janeiro de 2003.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei Complementar entra em vigor na data de sua publicação.\nCampo Grande, 8 de março de 2018.\nREINALDO AZAMBUJA SILVA\nGovernador do Estado\nANTONIO CARLOS VIDEIRA\nSecretário de Estado de Justiça e Segurança Pública\n"
+      }
+     },
+     "credits": {
+      "art-0002": [
+       "lc-2022-301"
+      ]
+     },
+     "in_force_basis": "LC 301: Diário Oficial publication 2022-11-08; commencement clause takes effect on publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained.",
+      "in_force_basis": "LC 301: Diário Oficial publication 2022-11-08; commencement clause takes effect on publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "lc-2018-245": {
+   "label": "Lei Complementar nº 245, de 08/03/2018",
+   "title": "Cria, na estrutura da Polícia Militar do Estado de Mato Grosso do Sul, o estabelecimento penal militar denominado Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), localizado no Município de Campo Grande-MS.",
+   "kind": "law",
+   "enacted": "2018-03-08",
+   "published": "2018-03-09",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/2c56027b233fa64b0425824b0044147b?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-301": {
+   "label": "Lei Complementar nº 301, de 07/11/2022",
+   "title": "Acrescenta o parágrafo único ao art. 2º da Lei Complementar nº 245, de 8 de março de 2018, que cria, na estrutura da Polícia Militar do Estado de Mato Grosso do Sul, o estabelecimento penal militar denominado Presídio Militar Estadual (PME), Centro de Ressocialização Fidelcino Rodrigues (Sargento Baiano), localizado no Município de Campo Grande-MS.",
+   "kind": "law",
+   "enacted": "2022-11-07",
+   "published": "2022-11-08",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/6394cf5cac833bad042588f4004240db?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "sources": [
+  {
+   "name": "Governo do Estado de Mato Grosso do Sul, retained earlier wording and amending acts",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Governo do Estado de Mato Grosso do Sul, Consultar Legislação (Governadoria), aacpdappls.net.ms.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text (\"Os textos contidos nesta base de dados têm caráter meramente informativo\"): only the Diário Oficial is authoritative."
+  }
+ ],
+ "decisions": [
+  "Earlier versions replace only the ranges before their dated amendments; the newest wording equals the official consolidated source.",
+  "Every selected source has zero normative images: its two image elements are a blank icon and navigation button.",
+  "LC 109 and its amendments distinguish entry into force from later financial effects; the entry-into-force clauses date the versions."
+ ],
+ "ai_use": [
+  "GPT-6 wrote extraction and validation code; no generated or corrected legal text or OCR was used."
+ ]
+}

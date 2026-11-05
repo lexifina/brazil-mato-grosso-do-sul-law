@@ -1,0 +1,369 @@
+{
+ "corrects": "20-lc-02.json",
+ "acts": [
+  {
+   "slug": "lc-2004-109",
+   "short": "LC 109/2004",
+   "title": "Lei Complementar nº 109, de 23/12/2004",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+   "first_law": "lc-2004-109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-02-01",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+     "sha256": "f2bcb847304f70c403f683258f64d9bab712b690ef5dcf8cbefa6a09a79af94f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 109, DE 23 DE DEZEMBRO DE 2004.\nAltera dispositivos da Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.\nPublicado no Diário Oficial nº 6.394, de 27 de dezembro de 2004.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os dispositivos da Lei Complementar n° 87, de 31 de janeiro de 2000, abaixo indicados, passam a vigorar com a seguinte redação:\n\"Art. 8º A Educação Pública Estadual será prestada por integrantes do Grupo Educação do Quadro Permanente do Estado de Mato Grosso do Sul, identificados pelas carreiras e categorias funcionais seguintes:\nI - carreira Profissional de Educação Básica:\na) Professor, nas funções de:\n1. Docência;\n2. Coordenação Pedagógica;\n3. Direção Escolar e Assessoramento Escolar;\nII - carreira Apoio à Educação Básica:\na) Gestor de Atividades Educacionais;\nb) Assistente de Atividades Educacionais;\nc) Agente de Atividades Educacionais;\nd) Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 9º As carreiras Profissional de Educação Básica e Apoio à Educação Básica são integradas por categorias funcionais desdobradas:\nI - em oito classes e quatro níveis, a de Professor;\nII - em oito classes, a de Gestor de Atividades Educacionais;\nIII - em quatro classes e oito níveis, as de Assistente de Atividades Educacionais, de Agente de Atividades Educacionais e de Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 10. As classes das categorias funcionais das carreiras Profissional de Educação Básica e Apoio à Educação Básica serão identificadas, sucessivamente de forma crescente, conforme a respectiva quantidade, pelas letras A, B, C, D, E, F, G e H, que constituem a linha de promoção no cargo.\" (NR)\n\"Art. 12. ...............................\nII - Apoio à Educação Básica:\na) Gestor de Atividades Educacionais, escolaridade obtida em curso superior de graduação;\nb) Assistente de Atividades Educacionais, escolaridade obtida em curso de nível médio;\nc) Agente de Atividades Educacionais e Auxiliar de Atividades Educacionais, escolaridade em nível do ensino fundamental.\" (NR)\n\"Art. 49. O piso salarial da categoria funcional de Professor é o fixado para a classe A, nível I, com carga horária de vinte horas semanais, correspondendo os vencimentos dos ocupantes dos cargos que a integram aos valores resultantes da aplicação conjugada dos seguintes coeficientes:\nI) em relação às classes:\na) classe A, coeficiente 1;\nb) classe B, coeficiente 1,15;\nc) classe C, coeficiente 1,32;\nd) classe D, coeficiente 1,38;\ne) classe E, coeficiente 1,44;\nf) classe F, coeficiente 1,5;\ng) classe G, coeficiente 1,55;\nh) classe H, coeficiente 1,61;\nII - em relação aos níveis de habilitação:\na) nível I, coeficiente 1;\nb) nível II, coeficiente 1,5;\nc) nível III, coeficiente 1,6;\nd) nível IV, coeficiente 1,65.\nParágrafo único. A remuneração dos integrantes das categorias funcionais da carreira Apoio à Educação Básica são fixadas conforme dispuser a legislação do Plano de Cargos, Empregos e Carreiras do Poder Executivo e legislação complementar.\" (NR)\n\"Art. 68. A cedência de integrantes das carreiras Profissional do Ensino Básico e Apoio ao Ensino Básico somente será autorizada sem ônus para a origem, ressalvado o atendimento à educação especial, e com ônus para órgãos da Administração Pública Estadual ou município do Estado, mediante ressarcimento das despesas com remuneração e encargos ou em contrapartida, mediante cessão de outro servidor de categoria funcional e nível de habilitação similar ao cedido\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2° O incentivo financeiro de que trata o inciso I do art. 54 da Lei Complementar n° 87, de 2000, passa a corresponder a sessenta por cento, a partir de junho de 2005, e alterado para oitenta por cento e cem por cento, respectivamente, após doze meses e vinte e quatro meses da vigência desta Lei Complementar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei Complementar entra em vigor em 1º de fevereiro de 2005.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se o § 1° do art. 49 e o parágrafo único do art. 50 da Lei Complementar n° 87, de 31 de janeiro de 2000.\nCampo Grande, 23 de dezembro de 2004.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "000-titulo": [
+       "lc-2004-109"
+      ],
+      "art-0001": [
+       "lc-2004-109"
+      ],
+      "art-0002": [
+       "lc-2004-109"
+      ],
+      "art-0003": [
+       "lc-2004-109"
+      ],
+      "art-0004": [
+       "lc-2004-109"
+      ]
+     },
+     "in_force_basis": "LC 109 art. 3: entra em vigor em 1º de fevereiro de 2005.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained. Two isolated ordinal fragments from struck-through historical references excluded.",
+      "in_force_basis": "LC 109 art. 3: entra em vigor em 1º de fevereiro de 2005."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2008-05-16",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+     "sha256": "f2bcb847304f70c403f683258f64d9bab712b690ef5dcf8cbefa6a09a79af94f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 109, DE 23 DE DEZEMBRO DE 2004.\nAltera dispositivos da Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.\nPublicado no Diário Oficial nº 6.394, de 27 de dezembro de 2004.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os dispositivos da Lei Complementar n° 87, de 31 de janeiro de 2000, abaixo indicados, passam a vigorar com a seguinte redação:\n\"Art. 8º A Educação Pública Estadual será prestada por integrantes do Grupo Educação do Quadro Permanente do Estado de Mato Grosso do Sul, identificados pelas carreiras e categorias funcionais seguintes:\nI - carreira Profissional de Educação Básica:\na) Professor, nas funções de:\n1. Docência;\n2. Coordenação Pedagógica;\n3. Direção Escolar e Assessoramento Escolar;\nII - carreira Apoio à Educação Básica:\na) Gestor de Atividades Educacionais;\nb) Assistente de Atividades Educacionais;\nc) Agente de Atividades Educacionais;\nd) Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 9º As carreiras Profissional de Educação Básica e Apoio à Educação Básica são integradas por categorias funcionais desdobradas:\nI - em oito classes e quatro níveis, a de Professor;\nII - em oito classes, a de Gestor de Atividades Educacionais;\nIII - em quatro classes e oito níveis, as de Assistente de Atividades Educacionais, de Agente de Atividades Educacionais e de Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 10. As classes das categorias funcionais das carreiras Profissional de Educação Básica e Apoio à Educação Básica serão identificadas, sucessivamente de forma crescente, conforme a respectiva quantidade, pelas letras A, B, C, D, E, F, G e H, que constituem a linha de promoção no cargo.\" (NR)\n\"Art. 12. ...............................\nII - Apoio à Educação Básica:\na) Gestor de Atividades Educacionais, escolaridade obtida em curso superior de graduação;\nb) Assistente de Atividades Educacionais, escolaridade obtida em curso de nível médio;\nc) Agente de Atividades Educacionais e Auxiliar de Atividades Educacionais, escolaridade em nível do ensino fundamental.\" (NR)\n\"Art. 49. O piso salarial da categoria funcional de Professor é o fixado para a classe A, nível I, com carga horária de vinte horas semanais, correspondendo os vencimentos dos ocupantes dos cargos que a integram aos valores resultantes da aplicação conjugada dos seguintes coeficientes:\nI) em relação às classes:\na) classe A, coeficiente 1;\nb) classe B, coeficiente 1,15;\nc) classe C, coeficiente 1,32;\nd) classe D, coeficiente 1,38;\ne) classe E, coeficiente 1,44;\nf) classe F, coeficiente 1,5;\ng) classe G, coeficiente 1,55;\nh) classe H, coeficiente 1,61;\nII - em relação aos níveis de habilitação:\na) nível I, coeficiente 1;\nb) nível II, coeficiente 1,5;\nc) nível III, coeficiente 1,6;\nd) nível IV, coeficiente 1,65.\nParágrafo único. A remuneração dos integrantes das categorias funcionais da carreira Apoio à Educação Básica são fixadas conforme dispuser a legislação do Plano de Cargos, Empregos e Carreiras do Poder Executivo e legislação complementar.\" (NR)\n\"Art. 68. A cedência de integrantes das carreiras Profissional do Ensino Básico e Apoio ao Ensino Básico somente será autorizada sem ônus para a origem, ressalvado o atendimento à educação especial, e com ônus para órgãos da Administração Pública Estadual ou município do Estado, mediante ressarcimento das despesas com remuneração e encargos ou em contrapartida, mediante cessão de outro servidor de categoria funcional e nível de habilitação similar ao cedido\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O incentivo financeiro de que trata o inciso I do art. 54 da Lei Complementar nº 87, de 31 de janeiro de 2000, na redação dada pela Lei Complementar nº 97, de 26 de dezembro de 2001, passa a corresponder ao percentual de 80% (oitenta por cento) do vencimento-base a partir do mês de maio de 2008.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei Complementar entra em vigor em 1º de fevereiro de 2005.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se o § 1° do art. 49 e o parágrafo único do art. 50 da Lei Complementar n° 87, de 31 de janeiro de 2000.\nCampo Grande, 23 de dezembro de 2004.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "art-0002": [
+       "lc-2008-126"
+      ]
+     },
+     "in_force_basis": "LC 126: Diário Oficial publication 2008-05-16; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained. Two isolated ordinal fragments from struck-through historical references excluded.",
+      "in_force_basis": "LC 126: Diário Oficial publication 2008-05-16; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2008-12-19",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+     "sha256": "f2bcb847304f70c403f683258f64d9bab712b690ef5dcf8cbefa6a09a79af94f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 109, DE 23 DE DEZEMBRO DE 2004.\nAltera dispositivos da Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.\nPublicado no Diário Oficial nº 6.394, de 27 de dezembro de 2004.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os dispositivos da Lei Complementar n° 87, de 31 de janeiro de 2000, abaixo indicados, passam a vigorar com a seguinte redação:\n\"Art. 8º A Educação Pública Estadual será prestada por integrantes do Grupo Educação do Quadro Permanente do Estado de Mato Grosso do Sul, identificados pelas carreiras e categorias funcionais seguintes:\nI - carreira Profissional de Educação Básica:\na) Professor, nas funções de:\n1. Docência;\n2. Coordenação Pedagógica;\n3. Direção Escolar e Assessoramento Escolar;\nII - carreira Apoio à Educação Básica:\na) Gestor de Atividades Educacionais;\nb) Assistente de Atividades Educacionais;\nc) Agente de Atividades Educacionais;\nd) Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 9º As carreiras Profissional de Educação Básica e Apoio à Educação Básica são integradas por categorias funcionais desdobradas:\nI - em oito classes e quatro níveis, a de Professor;\nII - em oito classes, a de Gestor de Atividades Educacionais;\nIII - em quatro classes e oito níveis, as de Assistente de Atividades Educacionais, de Agente de Atividades Educacionais e de Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 10. As classes das categorias funcionais das carreiras Profissional de Educação Básica e Apoio à Educação Básica serão identificadas, sucessivamente de forma crescente, conforme a respectiva quantidade, pelas letras A, B, C, D, E, F, G e H, que constituem a linha de promoção no cargo.\" (NR)\n\"Art. 12. ...............................\nII - Apoio à Educação Básica:\na) Gestor de Atividades Educacionais, escolaridade obtida em curso superior de graduação;\nb) Assistente de Atividades Educacionais, escolaridade obtida em curso de nível médio;\nc) Agente de Atividades Educacionais e Auxiliar de Atividades Educacionais, escolaridade em nível do ensino fundamental.\" (NR)\n\"Art. 49. O piso salarial da categoria funcional de Professor é o fixado para a classe A, nível I, com carga horária de vinte horas semanais, correspondendo os vencimentos dos ocupantes dos cargos que a integram aos valores resultantes da aplicação conjugada dos seguintes coeficientes:\nI) em relação às classes:\na) classe A, coeficiente 1;\nb) classe B, coeficiente 1,15;\nc) classe C, coeficiente 1,32;\nd) classe D, coeficiente 1,38;\ne) classe E, coeficiente 1,44;\nf) classe F, coeficiente 1,5;\ng) classe G, coeficiente 1,55;\nh) classe H, coeficiente 1,61;\nII - em relação aos níveis de habilitação:\na) nível I, coeficiente 1;\nb) nível II, coeficiente 1,5;\nc) nível III, coeficiente 1,6;\nd) nível IV, coeficiente 1,65.\nParágrafo único. A remuneração dos integrantes das categorias funcionais da carreira Apoio à Educação Básica são fixadas conforme dispuser a legislação do Plano de Cargos, Empregos e Carreiras do Poder Executivo e legislação complementar.\" (NR)\n\"Art. 68. A cedência de integrantes das carreiras Profissional do Ensino Básico e Apoio ao Ensino Básico somente será autorizada sem ônus para a origem, ressalvado o atendimento à educação especial, e com ônus para órgãos da Administração Pública Estadual ou município do Estado, mediante ressarcimento das despesas com remuneração e encargos ou em contrapartida, mediante cessão de outro servidor de categoria funcional e nível de habilitação similar ao cedido\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O incentivo financeiro de que trata o inciso I do art. 54 da Lei Complementar nº 87, de 31 de janeiro de 2000, na redação dada pela Lei Complementar nº 97, de 26 de dezembro de 2001, passa a corresponder ao percentual de 60% (sessenta por cento) do vencimento-base a partir do mês de janeiro de 2009.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei Complementar entra em vigor em 1º de fevereiro de 2005.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se o § 1° do art. 49 e o parágrafo único do art. 50 da Lei Complementar n° 87, de 31 de janeiro de 2000.\nCampo Grande, 23 de dezembro de 2004.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "art-0002": [
+       "lc-2008-131"
+      ]
+     },
+     "in_force_basis": "LC 131: Diário Oficial publication 2008-12-19; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained. Two isolated ordinal fragments from struck-through historical references excluded.",
+      "in_force_basis": "LC 131: Diário Oficial publication 2008-12-19; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2009-12-10",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+     "sha256": "f2bcb847304f70c403f683258f64d9bab712b690ef5dcf8cbefa6a09a79af94f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 109, DE 23 DE DEZEMBRO DE 2004.\nAltera dispositivos da Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.\nPublicado no Diário Oficial nº 6.394, de 27 de dezembro de 2004.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os dispositivos da Lei Complementar n° 87, de 31 de janeiro de 2000, abaixo indicados, passam a vigorar com a seguinte redação:\n\"Art. 8º A Educação Pública Estadual será prestada por integrantes do Grupo Educação do Quadro Permanente do Estado de Mato Grosso do Sul, identificados pelas carreiras e categorias funcionais seguintes:\nI - carreira Profissional de Educação Básica:\na) Professor, nas funções de:\n1. Docência;\n2. Coordenação Pedagógica;\n3. Direção Escolar e Assessoramento Escolar;\nII - carreira Apoio à Educação Básica:\na) Gestor de Atividades Educacionais;\nb) Assistente de Atividades Educacionais;\nc) Agente de Atividades Educacionais;\nd) Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 9º As carreiras Profissional de Educação Básica e Apoio à Educação Básica são integradas por categorias funcionais desdobradas:\nI - em oito classes e quatro níveis, a de Professor;\nII - em oito classes, a de Gestor de Atividades Educacionais;\nIII - em quatro classes e oito níveis, as de Assistente de Atividades Educacionais, de Agente de Atividades Educacionais e de Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 10. As classes das categorias funcionais das carreiras Profissional de Educação Básica e Apoio à Educação Básica serão identificadas, sucessivamente de forma crescente, conforme a respectiva quantidade, pelas letras A, B, C, D, E, F, G e H, que constituem a linha de promoção no cargo.\" (NR)\n\"Art. 12. ...............................\nII - Apoio à Educação Básica:\na) Gestor de Atividades Educacionais, escolaridade obtida em curso superior de graduação;\nb) Assistente de Atividades Educacionais, escolaridade obtida em curso de nível médio;\nc) Agente de Atividades Educacionais e Auxiliar de Atividades Educacionais, escolaridade em nível do ensino fundamental.\" (NR)\n\"Art. 49. O piso salarial da categoria funcional de Professor é o fixado para a classe A, nível I, com carga horária de vinte horas semanais, correspondendo os vencimentos dos ocupantes dos cargos que a integram aos valores resultantes da aplicação conjugada dos seguintes coeficientes:\nI) em relação às classes:\na) classe A, coeficiente 1;\nb) classe B, coeficiente 1,15;\nc) classe C, coeficiente 1,32;\nd) classe D, coeficiente 1,38;\ne) classe E, coeficiente 1,44;\nf) classe F, coeficiente 1,5;\ng) classe G, coeficiente 1,55;\nh) classe H, coeficiente 1,61;\nII - em relação aos níveis de habilitação:\na) nível I, coeficiente 1;\nb) nível II, coeficiente 1,5;\nc) nível III, coeficiente 1,6;\nd) nível IV, coeficiente 1,65.\nParágrafo único. A remuneração dos integrantes das categorias funcionais da carreira Apoio à Educação Básica são fixadas conforme dispuser a legislação do Plano de Cargos, Empregos e Carreiras do Poder Executivo e legislação complementar.\" (NR)\n\"Art. 68. A cedência de integrantes das carreiras Profissional do Ensino Básico e Apoio ao Ensino Básico somente será autorizada sem ônus para a origem, ressalvado o atendimento à educação especial, e com ônus para órgãos da Administração Pública Estadual ou município do Estado, mediante ressarcimento das despesas com remuneração e encargos ou em contrapartida, mediante cessão de outro servidor de categoria funcional e nível de habilitação similar ao cedido\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O incentivo financeiro de que trata o inciso I do art. 54 da Lei Complementar nº 87, de 31 de janeiro de 2000, na redação dada pela Lei Complementar nº 97, de 26 de dezembro de 2001, passa a corresponder ao percentual de 40% (quarenta por cento) do vencimento-base a partir do mês de janeiro de 2010.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei Complementar entra em vigor em 1º de fevereiro de 2005.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se o § 1° do art. 49 e o parágrafo único do art. 50 da Lei Complementar n° 87, de 31 de janeiro de 2000.\nCampo Grande, 23 de dezembro de 2004.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "art-0002": [
+       "lc-2009-139"
+      ]
+     },
+     "in_force_basis": "LC 139: Diário Oficial publication 2009-12-10; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained. Two isolated ordinal fragments from struck-through historical references excluded.",
+      "in_force_basis": "LC 139: Diário Oficial publication 2009-12-10; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2011-12-20",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+     "sha256": "f2bcb847304f70c403f683258f64d9bab712b690ef5dcf8cbefa6a09a79af94f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 109, DE 23 DE DEZEMBRO DE 2004.\nAltera dispositivos da Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.\nPublicado no Diário Oficial nº 6.394, de 27 de dezembro de 2004.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os dispositivos da Lei Complementar n° 87, de 31 de janeiro de 2000, abaixo indicados, passam a vigorar com a seguinte redação:\n\"Art. 8º A Educação Pública Estadual será prestada por integrantes do Grupo Educação do Quadro Permanente do Estado de Mato Grosso do Sul, identificados pelas carreiras e categorias funcionais seguintes:\nI - carreira Profissional de Educação Básica:\na) Professor, nas funções de:\n1. Docência;\n2. Coordenação Pedagógica;\n3. Direção Escolar e Assessoramento Escolar;\nII - carreira Apoio à Educação Básica:\na) Gestor de Atividades Educacionais;\nb) Assistente de Atividades Educacionais;\nc) Agente de Atividades Educacionais;\nd) Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 9º As carreiras Profissional de Educação Básica e Apoio à Educação Básica são integradas por categorias funcionais desdobradas:\nI - em oito classes e quatro níveis, a de Professor;\nII - em oito classes, a de Gestor de Atividades Educacionais;\nIII - em quatro classes e oito níveis, as de Assistente de Atividades Educacionais, de Agente de Atividades Educacionais e de Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 10. As classes das categorias funcionais das carreiras Profissional de Educação Básica e Apoio à Educação Básica serão identificadas, sucessivamente de forma crescente, conforme a respectiva quantidade, pelas letras A, B, C, D, E, F, G e H, que constituem a linha de promoção no cargo.\" (NR)\n\"Art. 12. ...............................\nII - Apoio à Educação Básica:\na) Gestor de Atividades Educacionais, escolaridade obtida em curso superior de graduação;\nb) Assistente de Atividades Educacionais, escolaridade obtida em curso de nível médio;\nc) Agente de Atividades Educacionais e Auxiliar de Atividades Educacionais, escolaridade em nível do ensino fundamental.\" (NR)\n\"Art. 49. O piso salarial da categoria funcional de Professor é o fixado para a classe A, nível I, com carga horária de vinte horas semanais, correspondendo os vencimentos dos ocupantes dos cargos que a integram aos valores resultantes da aplicação conjugada dos seguintes coeficientes:\nI) em relação às classes:\na) classe A, coeficiente 1;\nb) classe B, coeficiente 1,15;\nc) classe C, coeficiente 1,32;\nd) classe D, coeficiente 1,38;\ne) classe E, coeficiente 1,44;\nf) classe F, coeficiente 1,5;\ng) classe G, coeficiente 1,55;\nh) classe H, coeficiente 1,61;\nII - em relação aos níveis de habilitação:\na) nível I, coeficiente 1;\nb) nível II, coeficiente 1,5;\nc) nível III, coeficiente 1,6;\nd) nível IV, coeficiente 1,65.\nParágrafo único. A remuneração dos integrantes das categorias funcionais da carreira Apoio à Educação Básica são fixadas conforme dispuser a legislação do Plano de Cargos, Empregos e Carreiras do Poder Executivo e legislação complementar.\" (NR)\n\"Art. 68. A cedência de integrantes das carreiras Profissional do Ensino Básico e Apoio ao Ensino Básico somente será autorizada sem ônus para a origem, ressalvado o atendimento à educação especial, e com ônus para órgãos da Administração Pública Estadual ou município do Estado, mediante ressarcimento das despesas com remuneração e encargos ou em contrapartida, mediante cessão de outro servidor de categoria funcional e nível de habilitação similar ao cedido\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O incentivo financeiro de que trata o inciso I do art. 54 da Lei Complementar nº 87, de 31 de janeiro de 2000, na redação dada pela Lei Complementar nº 97, de 26 de dezembro de 2001, passa a corresponder ao percentual de 35% (trinta e cinco por cento) do vencimento-base a partir do mês de janeiro de 2012.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei Complementar entra em vigor em 1º de fevereiro de 2005.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se o § 1° do art. 49 e o parágrafo único do art. 50 da Lei Complementar n° 87, de 31 de janeiro de 2000.\nCampo Grande, 23 de dezembro de 2004.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "art-0002": [
+       "lc-2011-156"
+      ]
+     },
+     "in_force_basis": "LC 156: Diário Oficial publication 2011-12-20; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained. Two isolated ordinal fragments from struck-through historical references excluded.",
+      "in_force_basis": "LC 156: Diário Oficial publication 2011-12-20; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2012-12-17",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+     "sha256": "f2bcb847304f70c403f683258f64d9bab712b690ef5dcf8cbefa6a09a79af94f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 109, DE 23 DE DEZEMBRO DE 2004.\nAltera dispositivos da Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.\nPublicado no Diário Oficial nº 6.394, de 27 de dezembro de 2004.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os dispositivos da Lei Complementar n° 87, de 31 de janeiro de 2000, abaixo indicados, passam a vigorar com a seguinte redação:\n\"Art. 8º A Educação Pública Estadual será prestada por integrantes do Grupo Educação do Quadro Permanente do Estado de Mato Grosso do Sul, identificados pelas carreiras e categorias funcionais seguintes:\nI - carreira Profissional de Educação Básica:\na) Professor, nas funções de:\n1. Docência;\n2. Coordenação Pedagógica;\n3. Direção Escolar e Assessoramento Escolar;\nII - carreira Apoio à Educação Básica:\na) Gestor de Atividades Educacionais;\nb) Assistente de Atividades Educacionais;\nc) Agente de Atividades Educacionais;\nd) Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 9º As carreiras Profissional de Educação Básica e Apoio à Educação Básica são integradas por categorias funcionais desdobradas:\nI - em oito classes e quatro níveis, a de Professor;\nII - em oito classes, a de Gestor de Atividades Educacionais;\nIII - em quatro classes e oito níveis, as de Assistente de Atividades Educacionais, de Agente de Atividades Educacionais e de Auxiliar de Atividades Educacionais.\" (NR)\n\"Art. 10. As classes das categorias funcionais das carreiras Profissional de Educação Básica e Apoio à Educação Básica serão identificadas, sucessivamente de forma crescente, conforme a respectiva quantidade, pelas letras A, B, C, D, E, F, G e H, que constituem a linha de promoção no cargo.\" (NR)\n\"Art. 12. ...............................\nII - Apoio à Educação Básica:\na) Gestor de Atividades Educacionais, escolaridade obtida em curso superior de graduação;\nb) Assistente de Atividades Educacionais, escolaridade obtida em curso de nível médio;\nc) Agente de Atividades Educacionais e Auxiliar de Atividades Educacionais, escolaridade em nível do ensino fundamental.\" (NR)\n\"Art. 49. O piso salarial da categoria funcional de Professor é o fixado para a classe A, nível I, com carga horária de vinte horas semanais, correspondendo os vencimentos dos ocupantes dos cargos que a integram aos valores resultantes da aplicação conjugada dos seguintes coeficientes:\nI) em relação às classes:\na) classe A, coeficiente 1;\nb) classe B, coeficiente 1,15;\nc) classe C, coeficiente 1,32;\nd) classe D, coeficiente 1,38;\ne) classe E, coeficiente 1,44;\nf) classe F, coeficiente 1,5;\ng) classe G, coeficiente 1,55;\nh) classe H, coeficiente 1,61;\nII - em relação aos níveis de habilitação:\na) nível I, coeficiente 1;\nb) nível II, coeficiente 1,5;\nc) nível III, coeficiente 1,6;\nd) nível IV, coeficiente 1,65.\nParágrafo único. A remuneração dos integrantes das categorias funcionais da carreira Apoio à Educação Básica são fixadas conforme dispuser a legislação do Plano de Cargos, Empregos e Carreiras do Poder Executivo e legislação complementar.\" (NR)\n\"Art. 68. A cedência de integrantes das carreiras Profissional do Ensino Básico e Apoio ao Ensino Básico somente será autorizada sem ônus para a origem, ressalvado o atendimento à educação especial, e com ônus para órgãos da Administração Pública Estadual ou município do Estado, mediante ressarcimento das despesas com remuneração e encargos ou em contrapartida, mediante cessão de outro servidor de categoria funcional e nível de habilitação similar ao cedido\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O incentivo financeiro de que trata o inciso I do art. 54 da Lei Complementar nº 87, de 31 de janeiro de 2000, na redação dada pela Lei Complementar nº 97, de 26 de dezembro de 2001, passa a corresponder ao percentual de 20% (vinte por cento) do vencimento-base a partir do mês de janeiro de 2013.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei Complementar entra em vigor em 1º de fevereiro de 2005.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se o § 1° do art. 49 e o parágrafo único do art. 50 da Lei Complementar n° 87, de 31 de janeiro de 2000.\nCampo Grande, 23 de dezembro de 2004.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "art-0002": [
+       "lc-2012-166"
+      ]
+     },
+     "in_force_basis": "LC 166: Diário Oficial publication 2012-12-17; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained. Two isolated ordinal fragments from struck-through historical references excluded.",
+      "in_force_basis": "LC 166: Diário Oficial publication 2012-12-17; commencement clause takes effect on publication. Later financial effects stated separately in art. 3; entry into force is publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "lc-2004-109": {
+   "label": "Lei Complementar nº 109, de 23/12/2004",
+   "title": "Altera dispositivos da Lei Complementar nº 87, de 31 de janeiro de 2000, que dispõe sobre o Estatuto dos Profissionais da Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2004-12-23",
+   "published": "2004-12-27",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/5db0dd122a29aae804256f7800494b2e?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2008-126": {
+   "label": "Lei Complementar nº 126, de 15/05/2008",
+   "title": "Altera dispositivo da Lei Complementar nº 109, de 23 de dezembro de 2004, concede reajuste ao vencimento-base do cargo de Professor da carreira Profissional de Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2008-05-15",
+   "published": "2008-05-16",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/30e79862a3a16a4c0425744b004e799e?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2008-131": {
+   "label": "Lei Complementar nº 131, de 18/12/2008",
+   "title": "Altera dispositivo da Lei Complementar nº 109, de 23 de dezembro de 2004, com a redação dada pela Lei Complementar nº 126, de 15 de maio de 2008, concede reajuste ao vencimento-base do cargo de Professor da carreira Profissional de Educação Básica do Estado de Mato Grosso do Sul, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2008-12-18",
+   "published": "2008-12-19",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/a258d41fd1eac40404257524005701e3?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2009-139": {
+   "label": "Lei Complementar nº 139, de 09/12/2009",
+   "title": "Altera dispositivo da Lei Complementar nº 109, de 23 de dezembro de 2004, com a redação dada pelas Leis Complementares nº 126, de 15 de maio de 2008 e nº 131, de 18 de dezembro de 2008, e concede reajuste ao vencimento-base do cargo de Professor da carreira Profissional de Educação Básica do Estado de Mato Grosso do Sul.",
+   "kind": "law",
+   "enacted": "2009-12-09",
+   "published": "2009-12-10",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/6c497468a7e04b14042576880048604c?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2011-156": {
+   "label": "Lei Complementar nº 156, de 19/12/2011",
+   "title": "Altera a redação do art. 2º da Lei Complementar nº 109, de 23 de dezembro de 2004, e concede reajuste ao vencimento-base do cargo de Professor da carreira Profissional de Educação Básica do Estado de Mato Grosso do Sul.",
+   "kind": "law",
+   "enacted": "2011-12-19",
+   "published": "2011-12-20",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/9c3360bda2e961660425796c0042059e?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2012-166": {
+   "label": "Lei Complementar nº 166, de 14/12/2012",
+   "title": "Altera a redação do art. 2º da Lei Complementar nº 109, de 23 de dezembro de 2004, e concede reajuste ao vencimento-base do cargo de Professor da carreira Profissional de Educação Básica do Estado de Mato Grosso do Sul.",
+   "kind": "law",
+   "enacted": "2012-12-14",
+   "published": "2012-12-17",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/d2f313c2b71c269d84257ad700415531?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "sources": [
+  {
+   "name": "Governo do Estado de Mato Grosso do Sul, retained earlier wording and amending acts",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Governo do Estado de Mato Grosso do Sul, Consultar Legislação (Governadoria), aacpdappls.net.ms.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text (\"Os textos contidos nesta base de dados têm caráter meramente informativo\"): only the Diário Oficial is authoritative."
+  }
+ ],
+ "decisions": [
+  "Earlier versions replace only the ranges before their dated amendments; the newest wording equals the official consolidated source.",
+  "Every selected source has zero normative images: its two image elements are a blank icon and navigation button.",
+  "LC 109 and its amendments distinguish entry into force from later financial effects; the entry-into-force clauses date the versions."
+ ],
+ "ai_use": [
+  "GPT-6 wrote extraction and validation code; no generated or corrected legal text or OCR was used."
+ ]
+}

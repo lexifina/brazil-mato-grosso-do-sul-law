@@ -1,0 +1,153 @@
+{
+ "corrects": "20-lc-03.json",
+ "acts": [
+  {
+   "slug": "lc-2013-179",
+   "short": "LC 179/2013",
+   "title": "Lei Complementar nº 179, de 17/12/2013",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/b401cfdfddb646b404257c45003d3d35?OpenDocument",
+   "first_law": "lc-2013-179",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-12-18",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/b401cfdfddb646b404257c45003d3d35?OpenDocument",
+     "sha256": "6162d2620d54742d516ac3ba2d874e80c649d14c2c68355b020610f3a33ea375",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 179, DE 17 DE DEZEMBRO DE 2013.\nFixa receita para o Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e para o Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE), e dá outras providências.\nPublicada no Diário Oficial nº 8.579, de 18 de dezembro de 2013, página 1.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam fixados como receita do Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e do Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE), além de outras previstas nas leis orgânicas próprias, os valores abaixo:\nI - 2 (duas) UFERMS, a serem recolhidas juntamente com o pagamento das custas judiciais e a estas acrescidas, no momento da distribuição da ação, reconvenção ou oposição, ou do pagamento final, nas hipóteses em que o recolhimento não for feito, antecipadamente, a ser rateado o montante em partes iguais entre o Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e o Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE), cabendo à Corregedoria-Geral de Justiça, no prazo de (30) trinta dias, regulamentar a forma de recolhimento;\nII - 10% (dez por cento) sobre todos os atos praticados pelos Serviços Notariais e de Registros e a estes acrescidos, cabendo, desse montante, 60% (sessenta por cento) ao Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP), e 40% (quarenta por cento) ao Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos oriundos desta Lei Complementar ficam vinculados ao aperfeiçoamento e ao desenvolvimento das atividades da Defensoria Pública e da Procuradoria-Geral do Estado, observada a cota-parte de cada entidade prevista no art. 1º desta Lei, devendo ser destinados, exclusivamente, ao custeio de despesas relacionadas com a instalação e o funcionamento dos seus órgãos de atuação, com a aquisição de bens e suprimentos, construção e reforma de imóveis e contratação de serviços, bem como aos das despesas realizadas para o aprimoramento profissional e cultural de seus membros, auxiliares e servidores, respectivamente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revoga-se a Lei Complementar nº 122, de 20 de dezembro de 2007.\nCampo Grande, 17 de dezembro de 2013.\nANDRÉ PUCCINELLI\nGovernador do Estado\nRAFAEL COLDIBELLI FRANCISCO\nProcurador-Geral do Estado\nPAULO ANDRE DEFANTE\nDefensor Público-Geral do Estado\n"
+      }
+     },
+     "credits": {
+      "000-titulo": [
+       "lc-2013-179"
+      ],
+      "art-0001": [
+       "lc-2013-179"
+      ],
+      "art-0002": [
+       "lc-2013-179"
+      ],
+      "art-0003": [
+       "lc-2013-179"
+      ],
+      "art-0004": [
+       "lc-2013-179"
+      ]
+     },
+     "in_force_basis": "Lei Complementar nº 179, de 17/12/2013: own commencement clause takes effect on official publication 2013-12-18.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained.",
+      "in_force_basis": "Lei Complementar nº 179, de 17/12/2013: own commencement clause takes effect on official publication 2013-12-18."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2024-01-02",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/b401cfdfddb646b404257c45003d3d35?OpenDocument",
+     "sha256": "6162d2620d54742d516ac3ba2d874e80c649d14c2c68355b020610f3a33ea375",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 179, DE 17 DE DEZEMBRO DE 2013.\nFixa receita para o Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e para o Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE), e dá outras providências.\nPublicada no Diário Oficial nº 8.579, de 18 de dezembro de 2013, página 1.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam fixados como receita do Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e do Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE), além de outras previstas nas leis orgânicas próprias, os valores abaixo:\nI - 2 (duas) UFERMS, a serem recolhidas juntamente com o pagamento das custas judiciais e a estas acrescidas, no momento da distribuição da ação, reconvenção ou oposição, ou do pagamento final, nas hipóteses em que o recolhimento não for feito, antecipadamente, a ser rateado o montante em partes iguais entre o Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e o Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE), cabendo à Corregedoria-Geral de Justiça, no prazo de (30) trinta dias, regulamentar a forma de recolhimento;\nII - 10% (dez por cento) sobre todos os atos praticados pelos Serviços Notariais e de Registros e a estes acrescidos, cabendo, desse montante, 60% (sessenta por cento) ao Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP), e 40% (quarenta por cento) ao Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE).\nParágrafo único. O percentual fixado no inciso II deste artigo, quando incidente sobre atos de escrituras públicas lavradas nas serventias extrajudiciais, com valor declarado, terá redução de 33% (trinta e três por cento) no repasse destinado ao Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e ao Fundo Especial da Procuradoria-Geral do Estado (FUNDE- PGE), mantida a repartição desse montante, nas mesmas proporções estabelecidas no referido inciso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos oriundos desta Lei Complementar ficam vinculados ao aperfeiçoamento e ao desenvolvimento das atividades da Defensoria Pública e da Procuradoria-Geral do Estado, observada a cota-parte de cada entidade prevista no art. 1º desta Lei, devendo ser destinados, exclusivamente, ao custeio de despesas relacionadas com a instalação e o funcionamento dos seus órgãos de atuação, com a aquisição de bens e suprimentos, construção e reforma de imóveis e contratação de serviços, bem como aos das despesas realizadas para o aprimoramento profissional e cultural de seus membros, auxiliares e servidores, respectivamente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revoga-se a Lei Complementar nº 122, de 20 de dezembro de 2007.\nCampo Grande, 17 de dezembro de 2013.\nANDRÉ PUCCINELLI\nGovernador do Estado\nRAFAEL COLDIBELLI FRANCISCO\nProcurador-Geral do Estado\nPAULO ANDRE DEFANTE\nDefensor Público-Geral do Estado\n"
+      }
+     },
+     "credits": {
+      "art-0001": [
+       "lc-2023-329"
+      ]
+     },
+     "in_force_basis": "LC 329: Diário Oficial publication 2024-01-02; commencement clause takes effect on publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained.",
+      "in_force_basis": "LC 329: Diário Oficial publication 2024-01-02; commencement clause takes effect on publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "lc-2013-179": {
+   "label": "Lei Complementar nº 179, de 17/12/2013",
+   "title": "Fixa receita para o Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) e para o Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE), e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-12-17",
+   "published": "2013-12-18",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/b401cfdfddb646b404257c45003d3d35?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-329": {
+   "label": "Lei Complementar nº 329, de 29/12/2023",
+   "title": "Acrescenta dispositivo à Lei Complementar nº 179, de 17 de dezembro de 2013, que fixa a Receita do Fundo Especial para o Aperfeiçoamento e o Desenvolvimento das Atividades da Defensoria Pública (FUNADEP) para o Fundo Especial da Procuradoria-Geral do Estado (FUNDE-PGE).",
+   "kind": "law",
+   "enacted": "2023-12-29",
+   "published": "2024-01-02",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/4f2e421443f05c3a04258a98004d9cdb?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "sources": [
+  {
+   "name": "Governo do Estado de Mato Grosso do Sul, retained earlier wording and amending acts",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Governo do Estado de Mato Grosso do Sul, Consultar Legislação (Governadoria), aacpdappls.net.ms.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text (\"Os textos contidos nesta base de dados têm caráter meramente informativo\"): only the Diário Oficial is authoritative."
+  }
+ ],
+ "decisions": [
+  "Earlier versions replace only the ranges before their dated amendments; the newest wording equals the official consolidated source.",
+  "Every selected source has zero normative images: its two image elements are a blank icon and navigation button.",
+  "LC 109 and its amendments distinguish entry into force from later financial effects; the entry-into-force clauses date the versions."
+ ],
+ "ai_use": [
+  "GPT-6 wrote extraction and validation code; no generated or corrected legal text or OCR was used."
+ ]
+}

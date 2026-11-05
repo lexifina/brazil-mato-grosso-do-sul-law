@@ -1,0 +1,207 @@
+{
+ "corrects": "20-lc-01.json",
+ "acts": [
+  {
+   "slug": "lc-2000-090",
+   "short": "LC 90/2000",
+   "title": "Lei Complementar nº 90, de 26/10/2000 (Dispõe sobre as áreas de atuação das fundações instituídas pelo Poder Executivo do Estado de Mato Grosso do Sul e dá outras providências.)",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/c420a580ade8d98004256c00005a23e7?OpenDocument",
+   "first_law": "lc-2000-090",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2000-10-27",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/c420a580ade8d98004256c00005a23e7?OpenDocument",
+     "sha256": "babb4feb208b9fd6c577ec3209fc0cc3caadcb7ef05f215f05008a70e1a11e91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 090, DE 26 DE OUTUBRO DE 2000.\nDispõe sobre as áreas de atuação das fundações instituídas pelo Poder Executivo do Estado de Mato Grosso do Sul e dá outras providências.\nPublicada no Diário Oficial nº 5.376, de 27 de outubro de 2000.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Administração Pública do Poder Executivo poderá manter ou propor a instituição de fundação para integrar a administração indireta desde que a finalidade da entidade se enquadre em uma ou mais das seguintes áreas de atuação:\nI - Saúde - execução de serviços de saúde para cumprimento de competência constitucional determinada ao Estado, para complementar serviços de saúde de competência dos Municípios ou para suprir deficiências na assistência à saúde prestada pela iniciativa privada;\nII - Assistência Social - prestação de serviços de assistência social aos necessitados, em especial, para amparar a criança, o adolescente, o idoso e o deficiente, assim como a promoção de ações visando criar oportunidades para a integração do trabalhador ao mercado de trabalho;\nIII - Educação - promoção e incentivo à educação básica, ao ensino especial, ao ensino técnico e à formação de nível universitário profissional e de pós-graduação, bem como a prestação de quaisquer outros serviços ou atividades vinculados à execução ou à disseminação da educação no Estado;\nIV - Cultura - fomento, incentivo e promoção de serviços ou atividades voltadas para a criação de oportunidades para o exercício dos direitos culturais e de acesso às fontes de cultura em todos os níveis de governo, bem como a prestação de apoio à valorização e à difusão das manifestações culturais no Estado;\nV - Desporto - desenvolvimento da prática de atividades desportivas na rede oficial de ensino, fomento aos programas e projetos para instalação de áreas para a prática de esportes pela população e incentivo ao desporto profissional e não-profissional;\nVI - Comunicação - estímulo às manifestações do pensamento, à criação, à expressão e à informação, sob qualquer forma, processo ou veículo, visando à disseminação do conhecimento, da educação e da cultura;\nVII - Ciência e Tecnologia - incentivo e a promoção da ciência e tecnologia, da capacitação técnica e da pesquisa, visando à busca de soluções para problemas regionais e para o desenvolvimento sustentável no Estado;\nVIII - Meio ambiente - proteção do meio ambiente, preservação e ordenamento do uso e exploração dos recursos naturais e o desenvolvimento de ações visando resguardar o equilíbrio do sistema ecológico, bem como a execução dos projetos de proteção do meio ambiente de iniciativa popular ou do Estado;\nIX - Qualidade no Serviço Público - incentivo, apoio, implementação de atividades de aperfeiçoamento de recursos humanos, mediante execução de programas de treinamento e desenvolvimento visando à qualidade, à produtividade e à modernização no serviço público, bem como à atuação desconcentrada de capacitação de pessoas e servidores públicos estaduais e municipais;\nX - Previdência Social - prestação de benefícios previdenciários a servidores públicos do Estado e a gerência dos recursos arrecadados para pagamento de aposentadorias, pensões ou outros benefícios similares;\nXI - Administração Pública - desenvolvimento de atividades de competência do Poder Executivo, que necessitem de autonomia gerencial para serem executadas, em especial, a implementação de estudos, pesquisas e atividades de planejamento visando ao desenvolvimento regional e integrado do Estado;\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A fundação instituída pelo Poder Público será voltada, principalmente, para a realização de ações e de atividades não lucrativas, mas de interesse coletivo.\nParágrafo único. A finalidade não-lucrativa não impede a fundação de cobrar pelos serviços que executar como forma de se ressarcir os seus custos e desenvolver novos projetos vinculados ao seu objeto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As fundações regem-se pelo Código Civil Brasileiro, submetem-se ao controle do Ministério Público Estadual e à fiscalização do Tribunal de Contas do Estado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei Complementar entra em vigor na data de sua publicação.\nCampo Grande, 26 de outubro de 2000.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "000-titulo": [
+       "lc-2000-090"
+      ],
+      "art-0001": [
+       "lc-2000-090"
+      ],
+      "art-0002": [
+       "lc-2000-090"
+      ],
+      "art-0003": [
+       "lc-2000-090"
+      ],
+      "art-0004": [
+       "lc-2000-090"
+      ]
+     },
+     "in_force_basis": "Lei Complementar nº 90, de 26/10/2000: own commencement clause takes effect on official publication 2000-10-27.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained.",
+      "in_force_basis": "Lei Complementar nº 90, de 26/10/2000: own commencement clause takes effect on official publication 2000-10-27."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2001-10-05",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/c420a580ade8d98004256c00005a23e7?OpenDocument",
+     "sha256": "babb4feb208b9fd6c577ec3209fc0cc3caadcb7ef05f215f05008a70e1a11e91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 090, DE 26 DE OUTUBRO DE 2000.\nDispõe sobre as áreas de atuação das fundações instituídas pelo Poder Executivo do Estado de Mato Grosso do Sul e dá outras providências.\nPublicada no Diário Oficial nº 5.376, de 27 de outubro de 2000.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Administração Pública do Poder Executivo poderá manter ou propor a instituição de fundação para integrar a administração indireta desde que a finalidade da entidade se enquadre em uma ou mais das seguintes áreas de atuação:\nI - Saúde - execução de serviços de saúde para cumprimento de competência constitucional determinada ao Estado, para complementar serviços de saúde de competência dos Municípios ou para suprir deficiências na assistência à saúde prestada pela iniciativa privada;\nII - Assistência Social - prestação de serviços de assistência social aos necessitados, em especial, para amparar a criança, o adolescente, o idoso e o deficiente, assim como a promoção de ações visando criar oportunidades para a integração do trabalhador ao mercado de trabalho;\nIII - Educação - promoção e incentivo à educação básica, ao ensino especial, ao ensino técnico e à formação de nível universitário profissional e de pós-graduação, bem como a prestação de quaisquer outros serviços ou atividades vinculados à execução ou à disseminação da educação no Estado;\nIV - Cultura - fomento, incentivo e promoção de serviços ou atividades voltadas para a criação de oportunidades para o exercício dos direitos culturais e de acesso às fontes de cultura em todos os níveis de governo, bem como a prestação de apoio à valorização e à difusão das manifestações culturais no Estado;\nV - Desporto - desenvolvimento da prática de atividades desportivas na rede oficial de ensino, fomento aos programas e projetos para instalação de áreas para a prática de esportes pela população e incentivo ao desporto profissional e não-profissional;\nVI - Comunicação - estímulo às manifestações do pensamento, à criação, à expressão e à informação, sob qualquer forma, processo ou veículo, visando à disseminação do conhecimento, da educação e da cultura;\nVII - Ciência e Tecnologia - incentivo e a promoção da ciência e tecnologia, da capacitação técnica e da pesquisa, visando à busca de soluções para problemas regionais e para o desenvolvimento sustentável no Estado;\nVIII - Meio ambiente - proteção do meio ambiente, preservação e ordenamento do uso e exploração dos recursos naturais e o desenvolvimento de ações visando resguardar o equilíbrio do sistema ecológico, bem como a execução dos projetos de proteção do meio ambiente de iniciativa popular ou do Estado;\nIX - Qualidade no Serviço Público - incentivo, apoio, implementação de atividades de aperfeiçoamento de recursos humanos, mediante execução de programas de treinamento e desenvolvimento visando à qualidade, à produtividade e à modernização no serviço público, bem como à atuação desconcentrada de capacitação de pessoas e servidores públicos estaduais e municipais;\nX - Previdência Social - prestação de benefícios previdenciários a servidores públicos do Estado e a gerência dos recursos arrecadados para pagamento de aposentadorias, pensões ou outros benefícios similares;\nXI - Administração Pública - desenvolvimento de atividades de competência do Poder Executivo, que necessitem de autonomia gerencial para serem executadas, em especial, a implementação de estudos, pesquisas e atividades de planejamento visando ao desenvolvimento regional e integrado do Estado;\nXII - Turismo - fomentar, incentivar e promover serviços e atividades voltados para a identificação, seleção e divulgação de oportunidades de investimentos em turismo e exploração econômica dos recursos turísticos do Estado e a indução ao desenvolvimento e implantação de serviços de infra-estrutura de interesse turístico;\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A fundação instituída pelo Poder Público será voltada, principalmente, para a realização de ações e de atividades não lucrativas, mas de interesse coletivo.\nParágrafo único. A finalidade não-lucrativa não impede a fundação de cobrar pelos serviços que executar como forma de se ressarcir os seus custos e desenvolver novos projetos vinculados ao seu objeto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As fundações regem-se pelo Código Civil Brasileiro, submetem-se ao controle do Ministério Público Estadual e à fiscalização do Tribunal de Contas do Estado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei Complementar entra em vigor na data de sua publicação.\nCampo Grande, 26 de outubro de 2000.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "art-0001": [
+       "lc-2001-091"
+      ]
+     },
+     "in_force_basis": "LC 91: Diário Oficial publication 2001-10-05; commencement clause takes effect on publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained.",
+      "in_force_basis": "LC 91: Diário Oficial publication 2001-10-05; commencement clause takes effect on publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    },
+    {
+     "from": "2002-12-26",
+     "source_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/c420a580ade8d98004256c00005a23e7?OpenDocument",
+     "sha256": "babb4feb208b9fd6c577ec3209fc0cc3caadcb7ef05f215f05008a70e1a11e91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE MATO GROSSO DO SUL\nLEI COMPLEMENTAR Nº 090, DE 26 DE OUTUBRO DE 2000.\nDispõe sobre as áreas de atuação das fundações instituídas pelo Poder Executivo do Estado de Mato Grosso do Sul e dá outras providências.\nPublicada no Diário Oficial nº 5.376, de 27 de outubro de 2000.\nO GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL.\nFaço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Administração Pública do Poder Executivo poderá manter ou propor a instituição de fundação para integrar a administração indireta desde que a finalidade da entidade se enquadre em uma ou mais das seguintes áreas de atuação:\nI - Saúde - execução de serviços de saúde para cumprimento de competência constitucional determinada ao Estado, para complementar serviços de saúde de competência dos Municípios ou para suprir deficiências na assistência à saúde prestada pela iniciativa privada;\nII - Assistência Social - prestação de serviços de assistência social aos necessitados, em especial, para amparar a criança, o adolescente, o idoso e o deficiente, assim como a promoção de ações visando criar oportunidades para a integração do trabalhador ao mercado de trabalho;\nIII - Educação - promoção e incentivo à educação básica, ao ensino especial, ao ensino técnico e à formação de nível universitário profissional e de pós-graduação, bem como a prestação de quaisquer outros serviços ou atividades vinculados à execução ou à disseminação da educação no Estado;\nIV - Cultura - fomento, incentivo e promoção de serviços ou atividades voltadas para a criação de oportunidades para o exercício dos direitos culturais e de acesso às fontes de cultura em todos os níveis de governo, bem como a prestação de apoio à valorização e à difusão das manifestações culturais no Estado;\nV - Desporto - desenvolvimento da prática de atividades desportivas na rede oficial de ensino, fomento aos programas e projetos para instalação de áreas para a prática de esportes pela população e incentivo ao desporto profissional e não-profissional;\nVI - Comunicação - estímulo às manifestações do pensamento, à criação, à expressão e à informação, sob qualquer forma, processo ou veículo, visando à disseminação do conhecimento, da educação e da cultura;\nVII - Ciência e Tecnologia - incentivo e a promoção da ciência e tecnologia, da capacitação técnica e da pesquisa, visando à busca de soluções para problemas regionais e para o desenvolvimento sustentável no Estado;\nVIII - Meio ambiente - proteção do meio ambiente, preservação e ordenamento do uso e exploração dos recursos naturais e o desenvolvimento de ações visando resguardar o equilíbrio do sistema ecológico, bem como a execução dos projetos de proteção do meio ambiente de iniciativa popular ou do Estado;\nIX - Qualidade no Serviço Público - incentivo, apoio, implementação de atividades de aperfeiçoamento de recursos humanos, mediante execução de programas de treinamento e desenvolvimento visando à qualidade, à produtividade e à modernização no serviço público, bem como à atuação desconcentrada de capacitação de pessoas e servidores públicos estaduais e municipais;\nX - Previdência Social - prestação de benefícios previdenciários a servidores públicos do Estado e a gerência dos recursos arrecadados para pagamento de aposentadorias, pensões ou outros benefícios similares;\nXI - Administração Pública - desenvolvimento de atividades de competência do Poder Executivo, que necessitem de autonomia gerencial para serem executadas, em especial, a implementação de estudos, pesquisas e atividades de planejamento visando ao desenvolvimento regional e integrado do Estado;\nXII - Turismo - fomentar, incentivar e promover serviços e atividades voltados para a identificação, seleção e divulgação de oportunidades de investimentos em turismo e exploração econômica dos recursos turísticos do Estado e a indução ao desenvolvimento e implantação de serviços de infra-estrutura de interesse turístico;\nXII - Trabalho e Emprego - desenvolvimento de atividades ligadas ao emprego, nas áreas de formação para o trabalho, de qualificação e requalificação profissional, de intermediação de mão-de-obra, orientação trabalhista e atendimento ao trabalhador pelo Sistema Público de Emprego.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A fundação instituída pelo Poder Público será voltada, principalmente, para a realização de ações e de atividades não lucrativas, mas de interesse coletivo.\nParágrafo único. A finalidade não-lucrativa não impede a fundação de cobrar pelos serviços que executar como forma de se ressarcir os seus custos e desenvolver novos projetos vinculados ao seu objeto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As fundações regem-se pelo Código Civil Brasileiro, submetem-se ao controle do Ministério Público Estadual e à fiscalização do Tribunal de Contas do Estado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei Complementar entra em vigor na data de sua publicação.\nCampo Grande, 26 de outubro de 2000.\nJOSÉ ORCÍRIO MIRANDA DOS SANTOS\nGovernador\n"
+      }
+     },
+     "credits": {
+      "art-0001": [
+       "lc-2002-101"
+      ]
+     },
+     "in_force_basis": "LC 101: Diário Oficial publication 2002-12-26; commencement clause takes effect on publication.",
+     "correction": {
+      "reason": "Source-retained as-enacted wording and dated amending acts back-filled; published history retained.",
+      "in_force_basis": "LC 101: Diário Oficial publication 2002-12-26; commencement clause takes effect on publication."
+     },
+     "note": "Earlier wording retained by the official publisher; source dates and commencement clauses govern."
+    }
+   ]
+  }
+ ],
+ "laws": {
+  "lc-2000-090": {
+   "label": "Lei Complementar nº 90, de 26/10/2000",
+   "title": "Dispõe sobre as áreas de atuação das fundações instituídas pelo Poder Executivo do Estado de Mato Grosso do Sul e dá outras providências.",
+   "kind": "law",
+   "enacted": "2000-10-26",
+   "published": "2000-10-27",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/c420a580ade8d98004256c00005a23e7?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2001-091": {
+   "label": "Lei Complementar nº 91, de 04/10/2001",
+   "title": "Acrescenta dispositivo ao art. 1º da Lei Complementar nº 90, de 26 de outubro de 2000, que estabelece áreas de atuação das fundações instituídas pelo Poder Executivo do Estado de Mato Grosso do Sul.",
+   "kind": "law",
+   "enacted": "2001-10-04",
+   "published": "2001-10-05",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/3c907300bcc2b5f304256cd9006cea99?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2002-101": {
+   "label": "Lei Complementar nº 101, de 23/12/2002",
+   "title": "Acrescenta dispositivo à Lei Complementar nº 90, de 26 de outubro de 2000, que estabelece áreas de atuação das fundações instituídas pelo Poder Executivo do Estado de Mato Grosso do Sul.",
+   "kind": "law",
+   "enacted": "2002-12-23",
+   "published": "2002-12-26",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/66ecc3cfb53d53ff04256b140049444b/b4529b4f299e5b4f04256cda0040966f?OpenDocument",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "sources": [
+  {
+   "name": "Governo do Estado de Mato Grosso do Sul, retained earlier wording and amending acts",
+   "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Governo do Estado de Mato Grosso do Sul, Consultar Legislação (Governadoria), aacpdappls.net.ms.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text (\"Os textos contidos nesta base de dados têm caráter meramente informativo\"): only the Diário Oficial is authoritative."
+  }
+ ],
+ "decisions": [
+  "Earlier versions replace only the ranges before their dated amendments; the newest wording equals the official consolidated source.",
+  "Every selected source has zero normative images: its two image elements are a blank icon and navigation button.",
+  "LC 109 and its amendments distinguish entry into force from later financial effects; the entry-into-force clauses date the versions."
+ ],
+ "ai_use": [
+  "GPT-6 wrote extraction and validation code; no generated or corrected legal text or OCR was used."
+ ]
+}
