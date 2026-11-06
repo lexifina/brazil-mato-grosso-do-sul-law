@@ -1,14 +1,14 @@
 {
  "check": {
-  "acts": 288,
+  "acts": 332,
   "backwards": 0,
-  "corpus_sha256": "8ffffe8c82d014fb2bc14ee93b3c50a66a6b8bb467057b9b604c9128b62bfd40",
+  "corpus_sha256": "17dd0fa6feccc5f0a5e49c5b26e08f2cdc0e2874f5fba282669db61b64772850",
   "future_dated": 0,
   "merges": 0,
   "mismatches": 0,
   "missing_in_force": 0,
   "trailer_errors": 0,
-  "versions": 288
+  "versions": 341
  },
  "rebuild": {
   "commits": 341,
