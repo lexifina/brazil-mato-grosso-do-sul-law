@@ -1,0 +1,21 @@
+{
+ "corpus": "br/mato-grosso-do-sul/acts",
+ "path": "brazil/mato-grosso-do-sul/acts",
+ "acts": 332,
+ "future_branch": "futuro",
+ "publisher": "Governo do Estado de Mato Grosso do Sul (Consultar Legislação, Governadoria)",
+ "name": "Mato Grosso do Sul",
+ "code": "BR-MS",
+ "language": "pt",
+ "coverage": "332 acts, 349 dated versions from 1981-10-27 to 2026-11-05",
+ "history": "in-force",
+ "history_from": "1981-10-27",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Governo do Estado de Mato Grosso do Sul (Consultar Legislação, Governadoria).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
