@@ -149,7 +149,7 @@ DECISIONS = [
     'Títulos, Capítulos and Seções stand above the first article under them; "000-titulo" holds the title, the ementa '
     'and the preamble. Text after the last article (place, date, signatures) stays with the last article.',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the Mato Grosso do Sul legislation base."]
 
 
